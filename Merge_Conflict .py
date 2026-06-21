@@ -1,1 +1,1 @@
-print ("Merge conflict hands on");
+print ("Merge flict hands on");
